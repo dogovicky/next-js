@@ -1,0 +1,53 @@
+{
+  "tickets": [
+    {
+      "id": "1",
+      "title": "Fix the footer links",
+      "body": "Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text!",
+      "priority": "Low",
+      "user_email": "user@yahoo.com"
+    },
+    {
+      "id": "2",
+      "title": "Fix the footer links",
+      "body": "Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text!",
+      "priority": "Low",
+      "user_email": "user@yahoo.com"
+    },
+    {
+      "id": "3",
+      "title": "Fix the footer links",
+      "body": "Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text!",
+      "priority": "Low",
+      "user_email": "user@yahoo.com"
+    },
+    {
+      "id": "4",
+      "title": "Fix the footer links",
+      "body": "Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text!",
+      "priority": "Low",
+      "user_email": "user@yahoo.com"
+    },
+    {
+      "id": "5",
+      "title": "Fix the footer links",
+      "body": "Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text! Lorem Ipsum bla bla bla, some dummy text!",
+      "priority": "Low",
+      "user_email": "user@yahoo.com"
+    },
+    {
+      "id": 2,
+      "title": "new ticket",
+      "body": "bla bla bla",
+      "priority": "Medium",
+      "user_email": "user@example.com"
+    },
+    {
+      "id": 2,
+      "title": "hey",
+      "body": "yeyehhshshhs",
+      "priority": "High",
+      "user_email": "user@example.com"
+    }
+  ]
+}
